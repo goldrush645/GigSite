@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T20:57:17.511Z",
+  "updatedAt": "2026-12-07T21:06:49.542Z",
   "source": "Official concert providers",
   "updateStatus": "provider",
   "events": [
@@ -1705,6 +1705,27 @@
       "detectedAt": "2026-12-06T20:57:13.747Z",
       "source": "Moshtix",
       "url": "https://www.moshtix.com.au/v2/event/steve-hogarth-marillion-h-natural/196099",
+      "art": "art-d"
+    },
+    {
+      "id": "moshtix-201867",
+      "name": "Flora",
+      "artistName": "Flora",
+      "title": "Flora - This Feeling is a Memory Tour",
+      "short": "FLORA",
+      "tour": "Flora’s highly anticipated sophomore album, 'This Feeling is a Memory' represents a triumphant, unfolding evolution of their unique alt-folk sound. The album is a cohesive testament to Churchill’s personal recovery, speaking directly to healing, hope, and the enduring strength of bonds with loved ones.",
+      "city": "Sydney",
+      "venue": "The Lansdowne Hotel, Sydney",
+      "date": "2026-12-13",
+      "time": "6:00 PM",
+      "genre": "Rock",
+      "stage": "unknown",
+      "presale": null,
+      "sale": null,
+      "announced": null,
+      "detectedAt": "2026-12-07T21:06:45.378Z",
+      "source": "Moshtix",
+      "url": "https://www.moshtix.com.au/v2/event/flora-this-feeling-is-a-memory-tour/201867",
       "art": "art-d"
     },
     {
@@ -3932,5 +3953,5 @@
     "Moshtix",
     "Ticketmaster"
   ],
-  "ticketmasterUpdatedAt": "2026-12-06T20:57:17.511Z"
+  "ticketmasterUpdatedAt": "2026-12-07T21:06:49.542Z"
 }
