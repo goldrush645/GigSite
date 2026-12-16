@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T14:58:43.331Z",
+  "updatedAt": "2026-12-16T09:11:56.783Z",
   "source": "Official concert providers",
   "updateStatus": "provider",
   "events": [
@@ -70,9 +70,9 @@
       "id": "moshtix-202872",
       "name": "Dustin Dollin's Fine Mess",
       "artistName": "Dustin Dollin's Fine Mess",
-      "title": "Dustin Dollin's Fine Mess - Australian Tour w/ Speed Fairy // Ashpit",
+      "title": "Dustin Dollin's Fine Mess - Australian Tour w/ Bimbo // Ashpit",
       "short": "DUSTIN DOLLIN'S\nFINE MESS",
-      "tour": "Dustin Dollin's Fine Mess - Australian Tour w/ Speed Fairy // Ashpit",
+      "tour": "Dustin Dollin's Fine Mess - Australian Tour w/ Bimbo // Ashpit",
       "city": "Wollongong",
       "venue": "La La La's",
       "date": "2026-12-16",
@@ -84,7 +84,7 @@
       "announced": null,
       "detectedAt": "2026-12-11T10:13:22.244Z",
       "source": "Moshtix",
-      "url": "https://www.moshtix.com.au/v2/event/dustin-dollin-s-fine-mess-australian-tour-w-speed-fairy-ashpit/202872",
+      "url": "https://www.moshtix.com.au/v2/event/dustin-dollin-s-fine-mess-australian-tour-w-bimbo-ashpit/202872",
       "art": "art-a"
     },
     {
@@ -175,9 +175,9 @@
       "id": "moshtix-202995",
       "name": "was permanent",
       "artistName": "was permanent",
-      "title": "was permanent — ‘Corpses Ask More Questions Than They Give Answers’ Single Release w/ SILVAS // Livvy B // Fever Pitch",
+      "title": "was permanent — ‘Corpses Ask More Questions Than They Give Answers’ Single Release w/ SILVAS // Livy B // Fever Pitch",
       "short": "WAS PERMANENT",
-      "tour": "was permanent — ‘Corpses Ask More Questions Than They Give Answers’ Single Release w/ SILVAS // Livvy B // Fever Pitch",
+      "tour": "was permanent — ‘Corpses Ask More Questions Than They Give Answers’ Single Release w/ SILVAS // Livy B // Fever Pitch",
       "city": "Wollongong",
       "venue": "La La La's",
       "date": "2026-12-17",
@@ -189,7 +189,7 @@
       "announced": null,
       "detectedAt": "2026-12-11T10:13:22.244Z",
       "source": "Moshtix",
-      "url": "https://www.moshtix.com.au/v2/event/was-permanent-corpses-ask-more-questions-than-they-give-answers-single-release-w-silvas-livvy-b-fever-pitch/202995",
+      "url": "https://www.moshtix.com.au/v2/event/was-permanent-corpses-ask-more-questions-than-they-give-answers-single-release-w-silvas-livy-b-fever-pitch/202995",
       "art": "art-d"
     },
     {
@@ -1419,11 +1419,11 @@
     },
     {
       "id": "moshtix-201803",
-      "name": "★ S.A.S.H Sydney ★ Lauren Lo Sung ★ Saturday 26th December ★",
+      "name": "★ S.A.S.H Sydney ★Boxing Day Special ★ Fantastic Man ★ Saturday 26th December ★",
       "artistName": null,
-      "title": "★ S.A.S.H Sydney ★ Lauren Lo Sung ★ Saturday 26th December ★",
-      "short": "★ S.A.S.H SYDNEY ★ LAUREN LO\nSUNG ★ SATURDAY 26TH DECEMBER ★",
-      "tour": "★ S.A.S.H Sydney ★ Lauren Lo Sung ★ Saturday 26th December ★",
+      "title": "★ S.A.S.H Sydney ★Boxing Day Special ★ Fantastic Man ★ Saturday 26th December ★",
+      "short": "★ S.A.S.H SYDNEY ★BOXING DAY SPECIAL ★\nFANTASTIC MAN ★ SATURDAY 26TH DECEMBER ★",
+      "tour": "★ S.A.S.H Sydney ★Boxing Day Special ★ Fantastic Man ★ Saturday 26th December ★",
       "city": "Sydney",
       "venue": "Carousel Bar & Ballroom",
       "date": "2026-12-26",
@@ -1435,7 +1435,7 @@
       "announced": null,
       "detectedAt": "2026-12-15T14:58:38.994Z",
       "source": "Moshtix",
-      "url": "https://www.moshtix.com.au/v2/event/s-a-s-h-sydney-lauren-lo-sung-saturday-26th-december/201803",
+      "url": "https://www.moshtix.com.au/v2/event/s-a-s-h-sydney-boxing-day-special-fantastic-man-saturday-26th-december/201803",
       "art": "art-d"
     },
     {
@@ -3875,5 +3875,5 @@
     "Moshtix",
     "Ticketmaster"
   ],
-  "ticketmasterUpdatedAt": "2026-12-15T14:58:43.331Z"
+  "ticketmasterUpdatedAt": "2026-12-16T09:11:56.783Z"
 }
