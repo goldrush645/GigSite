@@ -1,29 +1,8 @@
 {
-  "updatedAt": "2026-12-20T23:30:29.711Z",
+  "updatedAt": "2026-12-22T02:07:47.850Z",
   "source": "Official concert providers",
   "updateStatus": "provider",
   "events": [
-    {
-      "id": "moshtix-195383",
-      "name": "Nic Jeffries’ Funkin’ Soul Review",
-      "artistName": "Nic Jeffries’ Funkin’ Soul Review",
-      "title": "Nic Jeffries’ Funkin’ Soul Review",
-      "short": "NIC JEFFRIES’ FUNKIN’\nSOUL REVIEW",
-      "tour": "A huge celebration of soul, funk and R&B",
-      "city": "Sydney",
-      "venue": "Lazybones Lounge Restaurant & Bar",
-      "date": "2026-12-21",
-      "time": "6:00 PM",
-      "genre": "Other",
-      "stage": "unknown",
-      "presale": null,
-      "sale": null,
-      "announced": null,
-      "detectedAt": "2026-12-14T08:59:16.728Z",
-      "source": "Moshtix",
-      "url": "https://www.moshtix.com.au/v2/event/nic-jeffries-funkin-soul-review/195383",
-      "art": "art-h"
-    },
     {
       "id": "moshtix-203248",
       "name": "Eso Eso",
@@ -3651,5 +3630,5 @@
     "Moshtix",
     "Ticketmaster"
   ],
-  "ticketmasterUpdatedAt": "2026-12-20T23:30:29.711Z"
+  "ticketmasterUpdatedAt": "2026-12-22T02:07:47.850Z"
 }
