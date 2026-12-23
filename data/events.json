@@ -1,29 +1,8 @@
 {
-  "updatedAt": "2026-12-22T02:07:47.850Z",
+  "updatedAt": "2026-12-23T00:27:38.988Z",
   "source": "Official concert providers",
   "updateStatus": "provider",
   "events": [
-    {
-      "id": "moshtix-203248",
-      "name": "Eso Eso",
-      "artistName": "Eso Eso",
-      "title": "Eso Eso + Joe Baez for salsa!",
-      "short": "ESO ESO",
-      "tour": "Salsa, Cumbia, Bachata, Merengue",
-      "city": "Sydney",
-      "venue": "Lazybones Lounge Restaurant & Bar",
-      "date": "2026-12-22",
-      "time": "6:00 PM",
-      "genre": "Other",
-      "stage": "unknown",
-      "presale": null,
-      "sale": null,
-      "announced": null,
-      "detectedAt": "2026-12-14T08:59:16.728Z",
-      "source": "Moshtix",
-      "url": "https://www.moshtix.com.au/v2/event/eso-eso-joe-baez-for-salsa/203248",
-      "art": "art-a"
-    },
     {
       "id": "moshtix-200267",
       "name": "Sam McNally’s Jazz-Funk Enterprise’ featuring Sheena Wilbow + The Hamiltons",
@@ -1054,6 +1033,27 @@
       "art": "art-h"
     },
     {
+      "id": "moshtix-203716",
+      "name": "Summer at The Vanguard: Porcelain Boy",
+      "artistName": null,
+      "title": "Summer at The Vanguard: Porcelain Boy",
+      "short": "SUMMER AT THE\nVANGUARD: PORCELAIN BOY",
+      "tour": "Summer at The Vanguard: Porcelain Boy",
+      "city": "Sydney",
+      "venue": "The Vanguard",
+      "date": "2027-01-06",
+      "time": "6:00 PM",
+      "genre": "Electronic",
+      "stage": "unknown",
+      "presale": null,
+      "sale": null,
+      "announced": null,
+      "detectedAt": "2026-12-23T00:27:34.857Z",
+      "source": "Moshtix",
+      "url": "https://www.moshtix.com.au/v2/event/summer-at-the-vanguard-porcelain-boy/203716",
+      "art": "art-e"
+    },
+    {
       "id": "moshtix-201326",
       "name": "Lvl 1 - KALIOPI & THE BLUES MESSENGERS + MITCH BROADHEAD",
       "artistName": null,
@@ -1136,6 +1136,27 @@
       "source": "Moshtix",
       "url": "https://www.moshtix.com.au/v2/event/rhodes-sienna-smith-east-coast-summer-stretch-tour-w-special-guests/203247",
       "art": "art-h"
+    },
+    {
+      "id": "moshtix-203976",
+      "name": "ivy Thursdays",
+      "artistName": "ivy Thursdays",
+      "title": "ivy Thursdays - 7th January",
+      "short": "IVY THURSDAYS",
+      "tour": "Sydney's Biggest Weekly Party",
+      "city": "Sydney",
+      "venue": "ivy",
+      "date": "2027-01-07",
+      "time": "9:00 PM",
+      "genre": "Electronic",
+      "stage": "unknown",
+      "presale": null,
+      "sale": null,
+      "announced": null,
+      "detectedAt": "2026-12-23T00:27:34.857Z",
+      "source": "Moshtix",
+      "url": "https://www.moshtix.com.au/v2/event/ivy-thursdays-7th-january/203976",
+      "art": "art-a"
     },
     {
       "id": "tm-1AvGZ_oGkmoz-UX",
@@ -3630,5 +3651,5 @@
     "Moshtix",
     "Ticketmaster"
   ],
-  "ticketmasterUpdatedAt": "2026-12-22T02:07:47.850Z"
+  "ticketmasterUpdatedAt": "2026-12-23T00:27:38.988Z"
 }
